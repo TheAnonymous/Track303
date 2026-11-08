@@ -9,7 +9,7 @@ Kitty steht unter derselben MIT-Lizenz wie Track303 (siehe `LICENSE`).
 ## Laufzeitbibliotheken
 
 - [Klangwerk](https://github.com/TheAnonymous/Klangwerk), MIT-Lizenz
-- [Vue](https://github.com/vuejs/core) 3.5.39, MIT-Lizenz
+- [Vue](https://github.com/vuejs/core) 3.5.45, MIT-Lizenz
 
 Die vollständigen Lizenztexte liegen den Paketen bei (`node_modules/klangwerk/LICENSE`,
 `node_modules/vue/LICENSE`).
